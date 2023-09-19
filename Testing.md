@@ -1,5 +1,5 @@
 # Testing
-This page is for some different test results regarding Aurora
+This page is for some different test results regarding Aurora. All tests are conducted with an Intel i7-1260P.
 ## Time Control Scaling
 This type of test tests how Aurora's strength scales with the time control it plays with.
 
