@@ -1,5 +1,17 @@
 # Testing
 This page is for some different test results regarding Aurora. All tests are conducted with an Intel i7-1260P.
+## Playing Strength
+This type of test tests how strong Aurora is compared to other engines.
+
+Test with tc=120+1 (CCRL Blitz Time Control) against [Shallow Blue v2.0.0](https://github.com/GunshipPenguin/shallow-blue/releases/tag/v2.0.0) ([~1719 CCRL Elo](https://ccrl.chessdom.com/ccrl/404/rating_list_all.html#:~:text=Shallow%20Blue%202.0.0%2064%2Dbit)) conducted on October 21, 2023
+```
+Score of shallowblue-v2.0.0 vs aurora: 599 - 658 - 143  [0.479] 1400
+...      shallowblue-v2.0.0 playing White: 368 - 261 - 72  [0.576] 701
+...      shallowblue-v2.0.0 playing Black: 231 - 397 - 71  [0.381] 699
+...      White vs Black: 765 - 492 - 143  [0.598] 1400
+Elo difference: -14.7 +/- 17.2, LOS: 4.8 %, DrawRatio: 10.2 
+```
+This suggests that Aurora is approximately 1734 elo.
 ## Time Control Scaling
 This type of test tests how Aurora's strength scales with the time control it plays with.
 
