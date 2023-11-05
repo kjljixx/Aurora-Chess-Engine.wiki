@@ -9,7 +9,7 @@ Score of shallowblue-v2.0.0 vs aurora: 599 - 658 - 143  [0.479] 1400
 ...      shallowblue-v2.0.0 playing White: 368 - 261 - 72  [0.576] 701
 ...      shallowblue-v2.0.0 playing Black: 231 - 397 - 71  [0.381] 699
 ...      White vs Black: 765 - 492 - 143  [0.598] 1400
-Elo difference: -14.7 +/- 17.2, LOS: 4.8 %, DrawRatio: 10.2 
+Elo difference: -14.7 +/- 17.2, LOS: 4.8 %, DrawRatio: 10.2 %
 ```
 This suggests that Aurora is approximately 1734 elo.
 ## Time Control Scaling
