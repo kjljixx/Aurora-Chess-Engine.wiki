@@ -15,7 +15,16 @@ This suggests that Aurora is approximately 1734 elo.
 ## Time Control Scaling
 This type of test tests how Aurora's strength scales with the time control it plays with.
 
-Test with tc=10+0.1 and tc=5+0.5 conducted on September 18, 2023
+Test with tc=10+0.1 and tc=5+0.05 conducted on January 25, 2024
+```
+Score of aurora10+0.1 vs aurora5+0.05: 5981 - 1316 - 2703  [0.733] 10000
+...      aurora10+0.1 playing White: 3340 - 471 - 1189  [0.787] 5000
+...      aurora10+0.1 playing Black: 2641 - 845 - 1514  [0.680] 5000
+...      White vs Black: 4185 - 3112 - 2703  [0.554] 10000
+Elo difference: 175.7 +/- 6.2, LOS: 100.0 %, DrawRatio: 27.0 %
+```
+
+Test with tc=10+0.1 and tc=5+0.05 conducted on September 18, 2023
 ```
 Score of aurora10+0.1 vs aurora5+0.05: 2942 - 967 - 1091  [0.698] 5000
 ...      aurora10+0.1 playing White: 1545 - 435 - 521  [0.722] 2501
