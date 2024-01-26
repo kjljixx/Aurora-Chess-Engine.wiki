@@ -3,6 +3,16 @@ This page is for some different test results regarding Aurora. All tests are con
 ## Playing Strength
 This type of test tests how strong Aurora is compared to other engines.
 
+Test with tc=120+1 (CCRL Blitz Time Control) against [Princhess v0.9.0](https://github.com/princesslana/princhess/releases/tag/0.9.0) ([~2271 CCRL Elo](https://www.computerchess.org.uk/ccrl/404/rating_list_all.html#:~:text=Princhess%200.9.0%2064%2Dbit)) conducted on January 26, 2024
+```
+Score of aurora vs princhess-v0.9.0: 692 - 573 - 335  [0.537] 1600
+...      aurora playing White: 432 - 197 - 172  [0.647] 801
+...      aurora playing Black: 260 - 376 - 163  [0.427] 799
+...      White vs Black: 808 - 457 - 335  [0.610] 1600
+Elo difference: 25.9 +/- 15.2, LOS: 100.0 %, DrawRatio: 20.9 %
+```
+This suggests that Aurora is approximately 2297 elo.
+
 Test with tc=120+1 (CCRL Blitz Time Control) against [Shallow Blue v2.0.0](https://github.com/GunshipPenguin/shallow-blue/releases/tag/v2.0.0) ([~1719 CCRL Elo](https://ccrl.chessdom.com/ccrl/404/rating_list_all.html#:~:text=Shallow%20Blue%202.0.0%2064%2Dbit)) conducted on October 21, 2023
 ```
 Score of shallowblue-v2.0.0 vs aurora: 599 - 658 - 143  [0.479] 1400
