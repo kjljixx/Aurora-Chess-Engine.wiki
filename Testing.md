@@ -1,5 +1,16 @@
 # Testing
 This page is for some different test results regarding Aurora. All tests are conducted with an Intel i7-1260P.
+## Progression Test
+This type of test tests how much elo Aurora has gained by testing against an older version of it.
+
+Test with tc=6+0.06 against Aurora v1.0.0 contucted on February 26, 2024
+```
+Score of aurora-v1.8.0 vs aurora-v1.0.0: 341 - 31 - 28  [0.887] 400
+...      aurora-v1.8.0 playing White: 187 - 5 - 9  [0.953] 201
+...      aurora-v1.8.0 playing Black: 154 - 26 - 19  [0.822] 199
+...      White vs Black: 213 - 159 - 28  [0.568] 400
+Elo difference: 358.8 +/- 49.8, LOS: 100.0 %, DrawRatio: 7.0 %
+```
 ## Playing Strength
 This type of test tests how strong Aurora is compared to other engines.
 
