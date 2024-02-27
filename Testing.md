@@ -3,7 +3,7 @@ This page is for some different test results regarding Aurora. All tests are con
 ## Progression Test
 This type of test tests how much elo Aurora has gained by testing against an older version of it.
 
-Test with tc=6+0.06 against Aurora v1.0.0 conducted on February 26, 2024
+Test with tc=6+0.06 of Aurora v1.8.0 against Aurora v1.0.0 conducted on February 26, 2024
 ```
 Score of aurora-v1.8.0 vs aurora-v1.0.0: 341 - 31 - 28  [0.887] 400
 ...      aurora-v1.8.0 playing White: 187 - 5 - 9  [0.953] 201
@@ -22,7 +22,7 @@ Score of aurora vs princhess-v0.9.0: 692 - 573 - 335  [0.537] 1600
 ...      White vs Black: 808 - 457 - 335  [0.610] 1600
 Elo difference: 25.9 +/- 15.2, LOS: 100.0 %, DrawRatio: 20.9 %
 ```
-This suggests that Aurora is approximately 2297 elo.
+This suggests that Aurora was approximately 2297 elo on January 26, 2024
 
 Test with tc=120+1 (CCRL Blitz Time Control) against [Shallow Blue v2.0.0](https://github.com/GunshipPenguin/shallow-blue/releases/tag/v2.0.0) ([~1719 CCRL Elo](https://ccrl.chessdom.com/ccrl/404/rating_list_all.html#:~:text=Shallow%20Blue%202.0.0%2064%2Dbit)) conducted on October 21, 2023
 ```
@@ -32,7 +32,7 @@ Score of shallowblue-v2.0.0 vs aurora: 599 - 658 - 143  [0.479] 1400
 ...      White vs Black: 765 - 492 - 143  [0.598] 1400
 Elo difference: -14.7 +/- 17.2, LOS: 4.8 %, DrawRatio: 10.2 %
 ```
-This suggests that Aurora is approximately 1734 elo.
+This suggests that Aurora was approximately 1734 elo on October 21, 2023
 ## Time Control Scaling
 This type of test tests how Aurora's strength scales with the time control it plays with.
 
