@@ -12,6 +12,7 @@ Score of aurora-v1.11.3 vs aurora-v1.8.0: 213 - 90 - 97  [0.654] 400
 Elo difference: 110.4 +/- 30.7, LOS: 100.0 %, DrawRatio: 24.3 %
 ```
 
+
 Test with tc=6+0.06 of Aurora v1.8.0 against Aurora v1.0.0 conducted on February 26, 2024
 ```
 Score of aurora-v1.8.0 vs aurora-v1.0.0: 341 - 31 - 28  [0.887] 400
