@@ -3,6 +3,15 @@ This page is for some different test results regarding Aurora. All tests are con
 ## Progression Test
 This type of test tests how much elo Aurora has gained by testing against an older version of it.
 
+Test with tc=6+0.06 of Aurora v1.11.3 against Aurora v1.8.0 conducted on February 26, 2024
+```
+Score of aurora-v1.11.3 vs aurora-v1.8.0: 213 - 90 - 97  [0.654] 400
+...      aurora-v1.11.3 playing White: 132 - 31 - 37  [0.752] 200
+...      aurora-v1.11.3 playing Black: 81 - 59 - 60  [0.555] 200
+...      White vs Black: 191 - 112 - 97  [0.599] 400
+Elo difference: 110.4 +/- 30.7, LOS: 100.0 %, DrawRatio: 24.3 %
+```
+
 Test with tc=6+0.06 of Aurora v1.8.0 against Aurora v1.0.0 conducted on February 26, 2024
 ```
 Score of aurora-v1.8.0 vs aurora-v1.0.0: 341 - 31 - 28  [0.887] 400
