@@ -1,5 +1,5 @@
 ## Hash
-The amount of memory in megabytes Aurora will *try* to limit itself to. If it is 0 (default), Aurora will not limit its memory usage. Usually Aurora ends up taking double the amount of memory than what is set in Hash.
+The amount of memory in megabytes Aurora will *try* to limit itself to. If it is 0 (default), Aurora will not limit its memory usage.
 
 ## Output Level
 The verbosity of the output to display during and after searches
