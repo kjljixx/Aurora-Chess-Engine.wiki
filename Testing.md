@@ -3,6 +3,15 @@ This page is for some different test results regarding Aurora. All tests are con
 ## Progression Test
 This type of test tests how much elo Aurora has gained by testing against an older version of it.
 
+
+Test with tc=6+0.06 of Aurora v1.16.2 against Aurora v1.11.3 conducted on July 14, 2024
+```
+Score of Aurora v1.16.2-dev vs Aurora v1.11.3: 321 - 143 - 137  [0.648] 601
+...      Aurora v1.16.2-dev playing White: 166 - 60 - 74  [0.677] 300
+...      Aurora v1.16.2-dev playing Black: 155 - 83 - 63  [0.620] 301
+...      White vs Black: 249 - 215 - 137  [0.528] 601
+Elo difference: 106.1 +/- 25.2, LOS: 100.0 %, DrawRatio: 22.8 %
+```
 Test with tc=6+0.06 of Aurora v1.11.3 against Aurora v1.8.0 conducted on February 26, 2024
 ```
 Score of aurora-v1.11.3 vs aurora-v1.8.0: 213 - 90 - 97  [0.654] 400
@@ -18,14 +27,6 @@ Score of aurora-v1.8.0 vs aurora-v1.0.0: 341 - 31 - 28  [0.887] 400
 ...      aurora-v1.8.0 playing Black: 154 - 26 - 19  [0.822] 199
 ...      White vs Black: 213 - 159 - 28  [0.568] 400
 Elo difference: 358.8 +/- 49.8, LOS: 100.0 %, DrawRatio: 7.0 %
-```
-Test with tc=6+0.06 of Aurora v1.16.2 against Aurora v1.11.3 conducted on July 14, 2024
-```
-Score of Aurora v1.16.2-dev vs Aurora v1.11.3: 321 - 143 - 137  [0.648] 601
-...      Aurora v1.16.2-dev playing White: 166 - 60 - 74  [0.677] 300
-...      Aurora v1.16.2-dev playing Black: 155 - 83 - 63  [0.620] 301
-...      White vs Black: 249 - 215 - 137  [0.528] 601
-Elo difference: 106.1 +/- 25.2, LOS: 100.0 %, DrawRatio: 22.8 %
 ```
 ## Playing Strength
 This type of test tests how strong Aurora is compared to other engines.
