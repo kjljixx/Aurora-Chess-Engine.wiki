@@ -19,6 +19,14 @@ Score of aurora-v1.8.0 vs aurora-v1.0.0: 341 - 31 - 28  [0.887] 400
 ...      White vs Black: 213 - 159 - 28  [0.568] 400
 Elo difference: 358.8 +/- 49.8, LOS: 100.0 %, DrawRatio: 7.0 %
 ```
+Test with tc=6+0.06 of Aurora v1.16.2 against Aurora v1.11.3 conducted on July 14, 2024
+```
+Score of Aurora v1.16.2-dev vs Aurora v1.11.3: 321 - 143 - 137  [0.648] 601
+...      Aurora v1.16.2-dev playing White: 166 - 60 - 74  [0.677] 300
+...      Aurora v1.16.2-dev playing Black: 155 - 83 - 63  [0.620] 301
+...      White vs Black: 249 - 215 - 137  [0.528] 601
+Elo difference: 106.1 +/- 25.2, LOS: 100.0 %, DrawRatio: 22.8 %
+```
 ## Playing Strength
 This type of test tests how strong Aurora is compared to other engines.
 
