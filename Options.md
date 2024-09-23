@@ -1,6 +1,9 @@
 ## Hash
 The amount of memory in megabytes Aurora will *try* to limit itself to. If it is 0 (default), Aurora will not limit its memory usage.
 
+## Threads
+Dummy option which only exists so that Aurora works in OpenBench
+
 ## Output Level
 The verbosity of the output to display during and after searches
 0: only output bestmove at end of search
