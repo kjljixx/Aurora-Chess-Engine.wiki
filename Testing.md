@@ -3,6 +3,14 @@ This page is for some different test results regarding Aurora. All tests are con
 ## Progression Test
 This type of test tests how much elo Aurora has gained by testing against an older version of it.
 
+Test with tc=6+0.06 of Aurora v1.20.1 against Aurora v1.16.2 conducted on September 20, 2024
+```
+Results of Aurora-v1.20.1 vs Aurora-v1.16.2 (6+0.06, 1t, 0MB, UHO_Lichess_4852_v1.epd):
+Elo: 94.50 +/- 17.58, nElo: 121.57 +/- 21.51
+LOS: 100.00 %, DrawRatio: 36.93 %, PairsRatio: 3.45
+Games: 1002, Wins: 511, Losses: 245, Draws: 246, Points: 634.0 (63.27 %)
+Ptnml(0-2): [21, 50, 185, 132, 113]
+```
 
 Test with tc=6+0.06 of Aurora v1.16.2 against Aurora v1.11.3 conducted on July 14, 2024
 ```
