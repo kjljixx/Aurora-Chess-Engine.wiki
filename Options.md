@@ -16,9 +16,3 @@ How much to search and explore during search rather than exploit. Aurora is stro
 
 ## Root Exploration Factor
 How much to search and explore during search at the root rather than exploit at the root. Aurora is strongest with the default value.
-
-## Eval Scale Factor
-The amount to multiply the evaluation of the NNUE by before using it. Aurora is strongest with the default value.
-
-## Search Time Portion
-How much to multiply the total time allotted at the start of a search to determine the amount of time allotted for that search. Aurora is strongest with the default value.
