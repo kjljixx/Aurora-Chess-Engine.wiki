@@ -9,11 +9,11 @@ Dummy option which only exists so that Aurora works in OpenBench
 
 ## Output Level
 The verbosity of the output to display during and after searches
--1: don't output anything (you probably never need to use this)
-0: only output bestmove at end of search
-1: ouput bestmove and info at end of search
-2: output bestmove and info at end of search and output info every 2 seconds
-3: output bestmove and info at end of search and output info + verbose move stats every 2 seconds
+* -1: don't output anything (you probably never need to use this)
+* 0: only output bestmove at end of search
+* 1: ouput bestmove and info at end of search
+* 2: output bestmove and info at end of search and output info every 2 seconds
+* 3: output bestmove and info at end of search and output info + verbose move stats every 2 seconds
 
 ## Other
 For best playing strength, all other options should be left untouched.
