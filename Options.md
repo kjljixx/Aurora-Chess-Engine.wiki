@@ -2,7 +2,7 @@
 The amount of memory in megabytes Aurora will *try* to limit itself to. If it is 0 (default), Aurora will not limit its memory usage.
 
 ## TTHash
-The amount of memory in megabytes to assign to the Transposition Table. If it is 0 (default), Aurora will assign some portion of the memory in the Hash option to the transposition table. Otherwise, TTHash uses extra memory separate from the Hash option.
+The amount of memory in megabytes to assign to the Transposition Table. If it is 0 (default), Aurora will assign some portion of the memory in the Hash option to the transposition table, meaning the max total memory usage will be the value of Hash in megabytes. Otherwise, TTHash uses extra memory separate from the Hash option, meaning the max total memory usage will be the value of Hash in megabytes + the value of TTHash in megabytes.
 
 ## Threads
 Dummy option which only exists so that Aurora works in OpenBench
